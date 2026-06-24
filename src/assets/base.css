@@ -1,0 +1,27 @@
+/* color palette from <https://github.com/vuejs/theme> */
+:root {
+
+}
+
+/* semantic color variables for this project */
+:root {
+
+
+  --section-gap: 160px;
+}
+
+@media (prefers-color-scheme: dark) {
+
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+
+}
