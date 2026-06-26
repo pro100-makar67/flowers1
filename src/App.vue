@@ -39,6 +39,12 @@
     <PromoOffers />
     <FlowerFilter />
     <ComboSlider />
+    <CategoriesGrid/>
+    <ReviewSlider/>
+    <IntsagramFeed/>
+    <DicentraPortal/>
+    <SeoDescription/>
+    <MainFooter/>
 
   </div>
 </template>
@@ -52,10 +58,16 @@ import AboutFeatures from '@/components/AboutFeatures.vue'
 import PromoOffers from '@/components/PromoOffers.vue'
 import FlowerFilter from '@/components/FlowerFilter.vue'
 import ComboSlider from '@/components/ComboSlider.vue'
+import MainFooter from './components/MainFooter.vue'
 
 import aboutBgFlower from '@/assets/Vector.svg'
 import aboutImg1 from '@/assets/service.svg'
 import aboutImg2 from '@/assets/tulpani.svg'
+import CategoriesGrid from "@/components/CategoriesGrid.vue";
+import ReviewSlider from "@/components/ReviewSlider.vue";
+import IntsagramFeed from "@/components/IntsagramFeed.vue";
+import DicentraPortal from "@/components/DicentraPortal.vue";
+import SeoDescription from "@/components/SeoDescription.vue";
 </script>
 
 <style>
